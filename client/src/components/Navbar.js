@@ -1,11 +1,11 @@
 import React from 'react'
+import { Link} from "react-router"
 
 const listItems = [
     'Dashboard',
     'Reports',
     'Calendars',
-    'Categories',
-    'About'
+    'Categories'
 ]
 
 const Navbar = () => {
@@ -15,7 +15,7 @@ const Navbar = () => {
             {
                 listItems.map((item) => (
                     <li className='relative group cursor-pointer' key={item}>
-                        {item}
+                        <Link to={`/${item.toLowerCase()}`}>{item}</Link>  
                         <span className='absolute left-0 bottom-[-5px] w-0 h-1 rounded-x1 bg-blue-500 transition-all duration-300 group-hover:w-full'></span>
                     </li>
                 ))
