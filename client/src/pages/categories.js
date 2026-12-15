@@ -5,7 +5,7 @@ function categories() {
         <div>
             <h1>On the Categories</h1>
             <p>Testing a change</p>
-            <p>test #2</p>
+            <p>test #3 - previous settings</p>
         </div>
     );
 }
